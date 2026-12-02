@@ -153,6 +153,12 @@
 :moneybag: | :globe_with_meridians: | [API ChatGPT](https://one-api.ir/api-chatgpt)            | سرویس ساخت ربات ChatGPT هوش مصنوعی
 :question: | :globe_with_meridians: | [API آرکپچا](https://docs.arcaptcha.co/fa/installation/) | سرویس محافظت در برابر بات‌ها و هرزنامه‌ها و آسیب‌های خودکار 
 :moneybag: | :globe_with_meridians: | [API هوش مصنوعی گیسو](https://gisoo.pro/api) | یک کلید سازگار با OpenAI برای مدل‌های GPT، Gemini، Claude، DeepSeek و دیگران؛ پرداخت از داخل ایران
+:question: | :globe_with_meridians: | [API وان‌ایکس‌ای‌آی](https://1xai.ir/en/docs) | API یکپارچه مدل‌های هوش مصنوعی با رابط‌های سازگار با OpenAI، Anthropic و Gemini
+:question: | :globe_with_meridians: | [API اول‌ای‌آی](https://docs.avalai.org/en/api-reference/introduction) | API یکپارچه مدل‌های هوش مصنوعی، تصویر، صوت و Embedding
+:question: | :globe_with_meridians: | [API هیبانا کلاد](https://hibanacloud.ir/openapi.json) | API اجرای مدل‌های هوش مصنوعی با مستندات OpenAPI
+:question: | :globe_with_meridians: | [API لیارا AI](https://liara.ir/products/ai/) | API اجرای مدل‌های هوش مصنوعی
+:question: | :globe_with_meridians: | [API باکس‌API](https://boxapi.ir/docs/ai) | API یکپارچه مدل‌های هوش مصنوعی، تصویر و ویدیو
+:question: | :globe_with_meridians: | [API دیپ‌فا](https://deepfa.ir/api) | API یکپارچه مدل‌های هوش مصنوعی سازگار با OpenAI
 
 [:arrow_heading_up: بازگشت به فهرست](#فهرست-دسته-بندی-ها)
 
@@ -250,6 +256,8 @@
 | :free: | :globe_with_meridians: | [API رایگان قیمت دلار، طلا، سکه و بازار ایران](https://github.com/iran-market/iran-market.github.io) | قیمت فعلی و تاریخچه ارز، طلا، سکه، تتر، رمزارزها و کالاها در قالب `JSON`؛ بدون ثبت‌نام و API Key، بروزرسانی قیمت‌ها هر ۳۰ دقیقه |
  :free: | :globe_with_meridians: | [API نرخ‌سنج](https://nerkh.jahankhahan.shop/developers) | نرخ لحظه‌ای و آرشیو روزانهٔ دلار، یورو، یوان، طلا و سکه (از ۱۳۸۹) و محاسبهٔ قیمت روز کالا؛ بدون ثبت‌نام و API Key
 :free::moneybag: | :globe_with_meridians: | [API نرخ ارز نِت اَرز](https://netarz.ir/docs/fx) | نرخ خرید و فروش بیش از ۳۰ ارز به تومان، مبدل و ویجت؛ طرح رایگان با ۱۵ دقیقه تأخیر، طرح پرو با نرخ زنده و آرشیو روزانه
+:question: | :globe_with_meridians: | [API ایران مارکت دیتا](https://iranmarketdata.ir/api) | API داده‌های زنده و تاریخی بازار ارز و طلا؛ دریافت دسترسی از ارائه‌دهنده
+:question: | :globe_with_meridians: | [API و MCP ارزبین](https://www.arzbin.com/developers/mcp) | MCP عمومی و فقط‌خواندنی برای نرخ ارز، طلا، رمزارز و داده‌های تاریخی
 
 [:arrow_heading_up: بازگشت به فهرست](#فهرست-دسته-بندی-ها)
 
@@ -273,6 +281,7 @@
  :question: | :iran: | [API نقشه تهران](https://map.tehran.ir/) | اطلاعات تهران بر روی نقشه، جهت خواست از منوی بیشتر گزینه رابط برنامه‌نویس نقشه را انتخاب کنید <!-- markdown-link-check-disable-line -->
  :free::moneybag: | :globe_with_meridians: | [API سایت map.ir](http://corp.map.ir/map-services/api-services/developers/) | یک سرویس دیگر نقشه ایرانی
  :free: | :globe_with_meridians: | [API پارسی مپ](https://www.parsimap.com/api/v2/docs/) | سرویس نقشه ایرانی با قابلیت استفاده عمومی یا اختصاصی
+:free: | :globe_with_meridians: | [API اطلاعات استان‌ها و شهرهای ایران](https://www.iran-locations-api.ir/documentation) | دریافت فهرست استان‌ها و شهرها به همراه مختصات جغرافیایی
 
 [:arrow_heading_up: بازگشت به فهرست](#فهرست-دسته-بندی-ها)
 
