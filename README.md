@@ -162,6 +162,7 @@
 :question: | :globe_with_meridians: | [API لیارا AI](https://liara.ir/products/ai/) | API اجرای مدل‌های هوش مصنوعی
 :question: | :globe_with_meridians: | [API باکس‌API](https://boxapi.ir/docs/ai) | API یکپارچه مدل‌های هوش مصنوعی، تصویر و ویدیو
 :question: | :globe_with_meridians: | [API دیپ‌فا](https://deepfa.ir/api) | API یکپارچه مدل‌های هوش مصنوعی سازگار با OpenAI
+:moneybag: | :globe_with_meridians: | [API دینا لبز](https://dinalabs.ir/docs) | یک کلید سازگار با OpenAI برای بیش از ۵۴۰ مدل، از Claude و GPT تا Gemini، DeepSeek و مدل‌های ایرانی؛ پرداخت تومانی
 
 [:arrow_heading_up: بازگشت به فهرست](#فهرست-دسته-بندی-ها)
 
