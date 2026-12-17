@@ -261,6 +261,7 @@
 :free::moneybag: | :globe_with_meridians: | [API نرخ ارز نِت اَرز](https://netarz.ir/docs/fx) | نرخ خرید و فروش بیش از ۳۰ ارز به تومان، مبدل و ویجت؛ طرح رایگان با ۱۵ دقیقه تأخیر، طرح پرو با نرخ زنده و آرشیو روزانه
 :question: | :globe_with_meridians: | [API ایران مارکت دیتا](https://iranmarketdata.ir/api) | API داده‌های زنده و تاریخی بازار ارز و طلا؛ دریافت دسترسی از ارائه‌دهنده
 :question: | :globe_with_meridians: | [API و MCP ارزبین](https://www.arzbin.com/developers/mcp) | MCP عمومی و فقط‌خواندنی برای نرخ ارز، طلا، رمزارز و داده‌های تاریخی
+:moneybag: | :globe_with_meridians: | [API قیمت الان‌چند](https://alanchand.com/media/api) | نرخ بازار آزاد دلار و ارز، طلا، سکه، رمزارز، آهن‌آلات، بورس کالا و صندوق‌های طلا به تومان؛ توکن آزمایشی ۳ روزه و کتابخانهٔ رسمی پایتون و Node.js
 
 [:arrow_heading_up: بازگشت به فهرست](#فهرست-دسته-بندی-ها)
 
