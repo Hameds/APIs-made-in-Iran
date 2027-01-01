@@ -162,6 +162,7 @@
 :question: | :globe_with_meridians: | [API لیارا AI](https://liara.ir/products/ai/) | API اجرای مدل‌های هوش مصنوعی
 :question: | :globe_with_meridians: | [API باکس‌API](https://boxapi.ir/docs/ai) | API یکپارچه مدل‌های هوش مصنوعی، تصویر و ویدیو
 :question: | :globe_with_meridians: | [API دیپ‌فا](https://deepfa.ir/api) | API یکپارچه مدل‌های هوش مصنوعی سازگار با OpenAI
+:free::moneybag: | :globe_with_meridians: | [API ایران روتر](https://iranrouter.com/fa/docs/quickstart) | یک API سازگار با OpenAI و Anthropic برای مدل‌های GPT، Claude، Gemini و DeepSeek؛ پرداخت ریالی و پلن رایگان
 
 [:arrow_heading_up: بازگشت به فهرست](#فهرست-دسته-بندی-ها)
 
